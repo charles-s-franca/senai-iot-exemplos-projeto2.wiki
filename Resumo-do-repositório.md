@@ -7,7 +7,7 @@ O objetivo deste projeto é criar uma solução para um estacionamento que preci
 ## Levantamento e preparação antes de começar a desenvolver
 
 * Identifique os requisitos funcionais (features)
-* * Dentro destes requisitos identifique as pequenas funcionalidades relacionadas (estórias)
+  * Dentro destes requisitos identifique as pequenas funcionalidades relacionadas (estórias)
 * Organize essas features e estórias no trello para melhor visualização do todo do projeto
 * Identifique os requisitos de hardware necessários para cada feature
 * Defina responsabilidades para cada pessoa do time baseado em suas habilidades
